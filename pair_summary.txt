@@ -1,0 +1,30 @@
+================================================================
+  PAIR x SPACING SWEEP REPORT
+  Window: 2024-04-01 to 2024-10-01
+  Generated: 05/02/2026 19:37:43
+  Halt: 99% (effectively off)
+  Seeds per cell: 30
+================================================================
+
+MEDIAN RETURN (%):
+Pair                1%       1.5%         2%       2.5% B&H
+BTC/USDT          1.1%      2.6%      1.4%      2.1%   -14.5%
+ETH/USDT         -8.7%     -6.6%     -1.3%     -1.5%   -32.5%
+SOL/USDT         -0.6%      4.6%      5.5%      4.5%   -28.2%
+DOGE/USDT       -54.4%    -31.6%    -24.4%    -15.2%   -51.1%
+
+WORST DRAWDOWN (%):
+Pair                1%       1.5%         2%       2.5%
+BTC/USDT         15.6%     12.1%      8.0%      9.1%
+ETH/USDT         32.4%     27.4%     15.2%     11.6%
+SOL/USDT         33.4%     27.1%     36.5%     18.1%
+DOGE/USDT        70.1%     47.8%     51.6%     28.2%
+
+VS BUY & HOLD (percentage points):
+Pair                1%       1.5%         2%       2.5%
+BTC/USDT         15.7     17.1     15.9     16.6
+ETH/USDT         23.8     25.9     31.2     31.0
+SOL/USDT         27.5     32.8     33.6     32.6
+DOGE/USDT        -3.3     19.5     26.7     35.9
+
+Total runtime: 19.4 minutes

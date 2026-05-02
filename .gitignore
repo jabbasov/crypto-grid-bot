@@ -1,0 +1,27 @@
+# secrets
+.env
+
+# runtime overrides
+config_override.json
+
+# state & logs
+logs/
+
+# cached OHLCV data
+data/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
